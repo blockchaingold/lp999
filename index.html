@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LP999 — Liquidity Layer for €999 | Ecosystem 123</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="LP999 — the liquidity layer for €999. Companion tokens on Ethereum, BSC, and Solana. Deep liquidity, staking, and cross-chain bridges.">
+    <meta name="keywords" content="LP999, LP999E, LP999B, LP999S, €999, liquidity, DeFi, Ethereum, BSC, Solana">
+    <meta name="robots" content="index, follow">
+</head>
+<body>
+    <div class="marquee-top"><div class="marquee-content"><span>⚡ LP999 LIQUIDITY LAYER</span><span>ETHEREUM</span><span>BSC</span><span>SOLANA</span><span>CROSS-CHAIN</span></div></div>
+    <header>
+        <div class="logo">💧 LP<span class="neon-text">999</span></div>
+        <nav>
+            <a href="index.html" class="active">Home</a>
+            <a href="ethereum.html">Ethereum</a>
+            <a href="bsc.html">BSC</a>
+            <a href="solana.html">Solana</a>
+            <a href="pools.html">Pools</a>
+            <a href="crosschain.html">Cross-Chain</a>
+        </nav>
+        <button id="theme-toggle" class="theme-btn">🌙</button>
+    </header>
+    <main class="hero">
+        <h1>LP<span class="gold-text">999</span></h1>
+        <p class="subtitle">The Liquidity Layer for €999. Three chains, one depth.</p>
+        <div id="live-counters" class="counter-container"></div>
+    </main>
+    <section class="grid-section">
+        <div class="card"><h2>🔷 LP999E (Ethereum)</h2><p>Liquidity companion token for €999 on Ethereum (ERC-20).</p><a href="ethereum.html" class="btn-gold">Explore →</a></div>
+        <div class="card"><h2>🟡 LP999B (BSC)</h2><p>Liquidity companion token for €999 on BSC (BEP-20).</p><a href="bsc.html" class="btn-gold">Explore →</a></div>
+        <div class="card"><h2>☀️ LP999S (Solana)</h2><p>Liquidity companion token for €999 on Solana (SPL).</p><a href="solana.html" class="btn-gold">Explore →</a></div>
+        <div class="card"><h2>🌊 Pools</h2><p>All active liquidity pools for LP999 and €999.</p><a href="pools.html" class="btn-gold">Explore →</a></div>
+        <div class="card"><h2>🌉 Cross-Chain</h2><p>Move LP999 across Ethereum, BSC & Solana.</p><a href="crosschain.html" class="btn-gold">Explore →</a></div>
+    </section>
+    <div class="marquee-bottom"><div class="marquee-content reverse"><span>LIQUIDITY</span><span>STAKING</span><span>CROSS-CHAIN</span><span>DEEP POOLS</span><span>LOW SLIPPAGE</span></div></div>
+    <footer><p>© 2026 Ecosystem 123. LP999 — The Liquidity Layer.</p></footer>
+    <script src="counter.js"></script>
+    <script>const toggleBtn = document.getElementById('theme-toggle'); const savedTheme = localStorage.getItem('theme'); if (savedTheme === 'light') { document.body.classList.add('light-theme'); toggleBtn.textContent = '☀️'; } toggleBtn.addEventListener('click', () => { document.body.classList.toggle('light-theme'); toggleBtn.textContent = document.body.classList.contains('light-theme') ? '☀️' : '🌙'; localStorage.setItem('theme', document.body.classList.contains('light-theme') ? 'light' : 'dark'); });</script>
+</body>
+</html>
