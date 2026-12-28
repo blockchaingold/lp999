@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LP999S — Solana Liquidity Token | LP999</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="marquee-top"><div class="marquee-content"><span>LP999S</span><span>SOLANA SPL</span><span>LIQUIDITY COMPANION</span></div></div>
+    <header>
+        <div class="logo">💧 LP<span class="neon-text">999</span></div>
+        <nav><a href="index.html">Home</a><a href="ethereum.html">Ethereum</a><a href="bsc.html">BSC</a><a href="solana.html" class="active">Solana</a><a href="pools.html">Pools</a><a href="crosschain.html">Cross-Chain</a></nav>
+        <button id="theme-toggle" class="theme-btn">🌙</button>
+    </header>
+    <main class="hero">
+        <img src="lp999-sol-logo.png" alt="LP999S" onerror="this.style.display='none'" style="max-width: 150px; border-radius: 50%; border: 2px solid var(--neon-gold); box-shadow: 0 0 50px var(--gold-glow); margin-bottom: 20px;">
+        <h1>LP999S <span class="gold-text">Solana</span></h1>
+        <p class="subtitle">SPL • Liquidity Companion for €999</p>
+        <p style="max-width:700px; margin:20px auto; color:var(--muted);">LP999S is the Solana-based liquidity companion token for €999. It powers deep pools on Raydium and Meteora, enabling low-slippage trading and arbitrage.</p>
+        <div style="background: rgba(255,215,0,0.05); border: 1px solid var(--neon-gold); border-radius: 12px; padding: 16px; margin: 20px auto; max-width: 800px; font-family: 'Courier New', monospace; font-size: 12px; color: var(--muted);">
+            📜 Contract: <span style="color: var(--neon-gold);">TBA</span>
+        </div>
+        <div style="margin: 30px 0;">
+            <a href="https://jup.ag/swap" target="_blank" class="btn-gold">Jupiter →</a>
+            <a href="https://solscan.io/" target="_blank" class="btn-neon">Solscan →</a>
+        </div>
+    </main>
+    <footer><p>© 2026 Ecosystem 123. LP999 — The Liquidity Layer.</p></footer>
+    <script>const toggleBtn = document.getElementById('theme-toggle'); const savedTheme = localStorage.getItem('theme'); if (savedTheme === 'light') { document.body.classList.add('light-theme'); toggleBtn.textContent = '☀️'; } toggleBtn.addEventListener('click', () => { document.body.classList.toggle('light-theme'); toggleBtn.textContent = document.body.classList.contains('light-theme') ? '☀️' : '🌙'; localStorage.setItem('theme', document.body.classList.contains('light-theme') ? 'light' : 'dark'); });</script>
+</body>
+</html>
