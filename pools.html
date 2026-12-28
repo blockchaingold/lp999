@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liquidity Pools — LP999</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="marquee-top"><div class="marquee-content"><span>LIQUIDITY POOLS</span><span>€999 / LP999E</span><span>€999 / LP999B</span><span>€999 / LP999S</span></div></div>
+    <header>
+        <div class="logo">💧 LP<span class="neon-text">999</span></div>
+        <nav><a href="index.html">Home</a><a href="ethereum.html">Ethereum</a><a href="bsc.html">BSC</a><a href="solana.html">Solana</a><a href="pools.html" class="active">Pools</a><a href="crosschain.html">Cross-Chain</a></nav>
+        <button id="theme-toggle" class="theme-btn">🌙</button>
+    </header>
+    <main class="hero"><h1>🌊 <span class="gold-text">Liquidity Pools</span></h1><p class="subtitle">All active pools for €999 and LP999.</p></main>
+    <section class="grid-section">
+        <div class="card"><h2>🔷 Ethereum Pool</h2><p>€999 / LP999E on Uniswap</p><a href="https://app.uniswap.org/#/swap" target="_blank" class="btn-gold">Open Pool →</a></div>
+        <div class="card"><h2>🟡 BSC Pool</h2><p>€999 / LP999B on PancakeSwap</p><a href="https://pancakeswap.finance/swap" target="_blank" class="btn-gold">Open Pool →</a></div>
+        <div class="card"><h2>☀️ Solana Pool</h2><p>€999 / LP999S on Raydium/Meteora</p><a href="https://raydium.io/swap/" target="_blank" class="btn-gold">Open Pool →</a></div>
+    </section>
+    <footer><p>© 2026 Ecosystem 123.</p></footer>
+    <script>const toggleBtn = document.getElementById('theme-toggle'); const savedTheme = localStorage.getItem('theme'); if (savedTheme === 'light') { document.body.classList.add('light-theme'); toggleBtn.textContent = '☀️'; } toggleBtn.addEventListener('click', () => { document.body.classList.toggle('light-theme'); toggleBtn.textContent = document.body.classList.contains('light-theme') ? '☀️' : '🌙'; localStorage.setItem('theme', document.body.classList.contains('light-theme') ? 'light' : 'dark'); });</script>
+</body>
+</html>
