@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cross-Chain Bridges — LP999 | Ecosystem 123</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="marquee-top"><div class="marquee-content"><span>CROSS-CHAIN</span><span>LP999</span><span>SOLANA</span><span>BSC</span><span>ETHEREUM</span></div></div>
+    <header>
+        <div class="logo">💧 LP<span class="neon-text">999</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="ethereum.html">Ethereum</a>
+            <a href="bsc.html">BSC</a>
+            <a href="solana.html">Solana</a>
+            <a href="pools.html">Pools</a>
+            <a href="crosschain.html" class="active">Cross-Chain</a>
+        </nav>
+        <button id="theme-toggle" class="theme-btn">🌙</button>
+    </header>
+    <main class="hero">
+        <h1>🌉 <span class="gold-text">Cross-Chain Bridges</span></h1>
+        <p class="subtitle">Move LP999 seamlessly between Ethereum, BSC, and Solana.</p>
+    </main>
+    <section class="grid-section">
+        <div class="card"><h2>🌉 Jupiter Bridge</h2><p>Bridge LP999S between Solana and EVM chains.</p><a href="https://jup.ag/bridge" target="_blank" class="btn-gold">Jupiter Bridge →</a></div>
+        <div class="card"><h2>🌉 Wormhole</h2><p>Cross-chain messaging and token transfers across 30+ blockchains.</p><a href="https://wormhole.com/" target="_blank" class="btn-gold">Wormhole →</a></div>
+        <div class="card"><h2>🌉 Portal Bridge</h2><p>Official Wormhole bridge for LP999 transfers.</p><a href="https://portalbridge.com/" target="_blank" class="btn-gold">Portal Bridge →</a></div>
+        <div class="card"><h2>🌉 Synapse Protocol</h2><p>Cross-chain liquidity and bridging for LP999 assets.</p><a href="https://synapseprotocol.com/" target="_blank" class="btn-gold">Synapse →</a></div>
+        <div class="card"><h2>🌉 Stargate</h2><p>Native asset bridging with deep liquidity across multiple chains.</p><a href="https://stargate.finance/" target="_blank" class="btn-gold">Stargate →</a></div>
+        <div class="card"><h2>🌉 LayerZero</h2><p>Omnichain interoperability protocol for LP999.</p><a href="https://layerzero.network/" target="_blank" class="btn-gold">LayerZero →</a></div>
+    </section>
+    <footer><p>© 2026 Ecosystem 123. LP999 — The Liquidity Layer.</p></footer>
+    <script>const toggleBtn = document.getElementById('theme-toggle'); const savedTheme = localStorage.getItem('theme'); if (savedTheme === 'light') { document.body.classList.add('light-theme'); toggleBtn.textContent = '☀️'; } toggleBtn.addEventListener('click', () => { document.body.classList.toggle('light-theme'); toggleBtn.textContent = document.body.classList.contains('light-theme') ? '☀️' : '🌙'; localStorage.setItem('theme', document.body.classList.contains('light-theme') ? 'light' : 'dark'); });</script>
+</body>
+</html>
