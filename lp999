@@ -1,0 +1,15 @@
+lp999/
+├── index.html
+├── ethereum.html
+├── bsc.html
+├── solana.html
+├── pools.html
+├── crosschain.html      ← НОВАЯ страница (кросс-чейн)
+├── style.css
+├── counter.js
+├── lp999-logo.png
+├── lp999-eth-logo.png
+├── lp999-bsc-logo.png
+├── lp999-sol-logo.png
+├── robots.txt
+└── sitemap.xml
